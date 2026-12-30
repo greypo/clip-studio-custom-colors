@@ -11,7 +11,7 @@ and passes all its functions on to the original, which you rename to `osqp_orig.
 
 ## Download
 
-[Download osqp.dll](https://github.com/greypo/clip-studio-custom-colors/releases/latest/download/osqp.dll)
+[Direct download of osqp.dll](https://github.com/greypo/clip-studio-custom-colors/releases/latest/download/osqp.dll) or get it from [Releases](https://github.com/greypo/clip-studio-custom-colors/releases/latest).
 
 ## Install (Windows)
 
