@@ -1,5 +1,7 @@
 # CSP Custom Colors
 
+![CSP Custom Colors settings and interface](preview.png)
+
 Adds custom interface colors to CLIP STUDIO PAINT on Windows (64-bit).
 
 Unofficial add-on, not affiliated with or endorsed by Celsys. Made for CSP 5.2.2. Use it at your own risk.
